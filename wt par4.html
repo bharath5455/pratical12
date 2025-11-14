@@ -1,0 +1,581 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.bottom{
+    width: 100%;
+    height: 50px;
+    background-color: rgb(247, 236, 214);
+    display: flex;
+    justify-content: right;
+}
+.bottom .b1{
+    width: 60%;
+    height: 50px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.bottom .b1 a{
+    text-decoration: none;
+}
+.bottom .b1 button{
+    width: 10%;
+    padding: 5px;
+    border-radius: 20px;
+}
+.bottom .b1  button{
+    background-color: rosybrown;
+    color: white;
+}
+header{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    width: 100%;
+    height: 100px;
+    /* border: 1px solid red; */
+    display: flex;
+    justify-content: space-between;
+    background-color: rgb(232, 220, 188);
+    position: sticky; 
+    top: 0;           
+}
+header .logo{
+    width:25% ;
+    height: 100px;
+    /* border: 2px solid green; */
+    display: flex;
+    justify-content: left;
+    /* align-items: center; */
+}
+header .nav{
+    width: 60%;
+    height: 100px;
+    /* border: 2px solid red; */
+    display: flex;
+    justify-content: space-evenly;
+}
+header .nav a{
+    text-decoration: none;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.bv{
+    width: 100%;
+    height: 600px;
+    /* border: 3px solid red; */
+    background-size: cover;
+    background-position: center;
+    animation: imageoverlap 4s infinite;
+}
+@keyframes imageoverlap {
+    0%   { 
+        background-image: url("image/marwadi-university-1.jpg"); 
+    }
+    50% 
+     { 
+        background-image: url("image/download.webp");
+     }
+    100%
+     {
+         background-image: url("image/marwadi-university-1.jpg");
+     }
+}
+.a{
+    width: 100%;
+    height: 750px;
+    /* border: 2px solid red; */
+    background-color: rgb(248, 243, 235);
+    padding: 40px;
+}
+.a .b{
+    width: 100%;
+    height: 100px;
+    /* border: 3px solid green; */
+    font-size: 25px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(55, 54, 54);
+}
+.a .c{
+    width: 100%;
+    height: 50px;
+    /* border: 3px solid green; */
+    border-bottom: 2px solid black;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    color: rgb(55, 54, 54);
+}
+.a .c a{
+    text-decoration: none;
+    color: black;
+}
+.a .d{
+    width: 100%;
+    height: 500px;
+    /* border: 6px solid brown; */
+    display: flex;
+    padding: 20px;
+}
+.a .d .e{
+    width: 30%;
+    height: 500px;
+    /* border: 6px solid brown; */
+    background-image: url("image/program-img.png");   /*image part*/
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 15px;
+    padding: 30px;
+}
+.a .d .f{
+    width: 70%;
+    height: auto;
+    /* border: 6px solid brown; */
+    /* padding: 20px; */
+    padding: 10px;
+}
+.a .d .f .g{
+    width: 100%;
+    height: 163px;
+    /* border: 2px solid greenyellow; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    padding: 20px;
+}
+.a .d .f .g .h{
+    width: 30%;
+    height: 95%;
+    border: 2px solid rgb(232, 220, 188);
+    align-content: end;
+    font-size: 20px;
+    border-radius: 15px;
+    color: rgb(68, 63, 63);
+}
+.how{
+    width: 100%;
+    height: 440px;
+    /* border: 2px solid red; */
+    padding: 20px;
+}
+.how .how1{
+    width: 100%;
+    height: 150px;
+    /* border: 2px solid red; */
+    font-size: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.how .how2{
+    width: 100%;
+    height: 250px;
+    /* border: 4px solid green; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.how .how2 .howin{
+    width: 20%;
+    height: 250px;
+    /* border: 4px solid rgb(46, 61, 46); */
+    /* display: flex;
+    justify-content: center;
+    align-items: center; */
+}
+.how .how2 .howin .div1{
+    width: 100%;
+    height:200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.how .how2 .howin h1{
+    font-size: 75px;
+}
+.how .how2 .howin .div2{
+    width: 100%;
+    height: 50px;
+    font-size: 30px;
+}
+.snap{
+    width: 100%;
+    height: 850px;
+    background-color: bisque;
+    /* border: 2px solid red; */
+}
+.snap .snap1{
+    width: 100%;
+    height: 150px;
+    /* border: 2px solid rgb(58, 32, 32); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+}
+.snap .snap2{
+    width: 100%;
+    height: 700px;
+    /* border: 5px solid greenyellow; */
+    padding: 40px;
+    display: flex;
+    
+
+}
+.snap .snap2 .snap21{
+    width: 30%;
+    height: 600px;
+    /* border: 5px solid rgb(149, 182, 101); */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 25px;
+    border-radius: 20px;
+}
+.snap .snap2 .snap22{
+    width: 70%;
+    height: 600px;
+    /* border: 4px solid brown; */
+    /* padding: 20px; */
+}
+.snap .snap2 .snap22 .met{
+    width:100%;
+    height: 300px;
+    /* border: 2px solid grey; */
+    display: flex;
+    justify-content: space-evenly;
+}
+.snap .snap2 .snap22 .met .kk{
+    width:22%;
+    height: 300px;
+    /* border: 2px solid grey; */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    border-radius: 20px;
+}
+
+.snap .snap2 .snap22 .mete{
+    width:100%;
+    height: 300px;
+    /* border: 2px solid grey;  */
+    display: flex;
+    justify-content: space-evenly;
+    
+}
+.snap .snap2 .snap22 .mete .ww{
+    width:30%;
+    height: 300px;
+    /* border: 2px solid grey; */
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 15px;
+    border-radius: 20px;
+}
+.pho{
+    width: 100%;
+    height: auto;
+    /* border: 2px solid rgb(76, 74, 58); */
+    margin-top: 50px;
+    padding: 20px;
+
+}
+.pho .pho1{
+    width: 100%;
+    height: 200px;
+    /* border: 2px solid rgb(116, 104, 35); */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 30px;
+    color: rgb(37, 33, 33);
+
+}
+.pho .pho2{
+    width: 100%;
+    height: 75px;
+    /* border: 2px solid gold; */
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    font-size: 30px;
+}
+.pho .pho2 a{
+    text-decoration: none;
+    color: rgb(65, 60, 60);
+}
+.pho .pho3{
+    width: 100%;
+    height: auto;
+    /* border: 5px solid brown; */
+    display: flex;
+    justify-content: space-evenly;
+    padding: 55px;
+}
+.pho .pho3 .pho33{
+    width: 30%;
+    height: 500px;
+    /* border: 5px solid greenyellow; */
+    border-radius: 50px;
+}
+.call{
+    width: 100%;
+    height: auto;
+    /* border: 2px solid red ; */
+    padding: 100px;
+    
+}
+.call .call1{
+    width: 100%;
+    height: 150px;
+    /* border: 2px solid red ;  */
+    display: flex;
+    justify-content: center;
+    /* align-items: center; */
+    font-size: 20px;
+    align-content: end;
+
+}
+.call .call2{
+    width: 100%;
+    height: auto;
+    /* border: 2px solid red ;  */
+    display: flex;
+    padding: 30px;
+
+    
+}
+.call .call2 .calim1{
+    width: 70%;
+    height: 550px;
+    /* border: 2px solid red ; */
+    border-radius: 20px;
+    /* padding: 20px; */
+    align-content: end;
+    color: white;
+    font-size: 35px;
+
+}
+.call .call2 .calim2{
+    width: 30%;
+    height: 550px;
+    /* padding: 10%; */
+    /* border: 6px solid green; */
+}
+.call .call2 .calim2 .calim21{
+    width: 100%;
+    height: 275px;
+    border-radius: 15px;
+    padding: 20px;
+    /* border: 4px solid black; */
+    align-content: end;
+    color: white;
+    font-size: 35px;
+}
+.call .call3{
+     width: 100%;
+    height: auto;
+    /* border: 2px solid red ; */
+    display: flex;
+     justify-content: space-evenly; 
+     padding: 30px;
+
+}
+.call .call3 .c3{
+    width: 30%;
+    height: 300px;
+    border-radius: 20px;
+    /* border: 5px solid lightgreen; */
+    align-content: end;
+    color: white;
+    font-size: 20px;
+}
+.call .bot{
+    width: 100%;
+    height: 100px;
+    /* border: 2px solid gold; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    
+}
+.call .bot button{
+    font-size: 50px;
+    background-color:rgb(232, 220, 188); 
+    border-radius: 20px;
+}
+footer{
+    width: 100%;
+    height: 80px;
+    /* border: 3px solid red; */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 20px;
+    background-color: rgb(232, 220, 188);
+}
+    </style>
+</head>
+<body>
+    <div class="bottom">
+        <div class="b1">
+        <button>Apply now</button>
+        <a href="">Login</a>
+        <a href="">Outcomes Based on Studens</a>
+        <a href="">Prepration</a>
+        <a href="">Home</a>
+        <i class="ri-search-line"></i>
+        </div>
+        
+    </div>
+    <header>
+        <div class="logo">
+            <img src="image/logo.svg" alt="">
+        </div>
+        <div class="nav">
+            <a href="">Academics</a>
+            <a href="">Academics</a>
+            <a href="">Life at university</a>
+            <a href="">Placements</a>
+            <a href="">About us</a>
+            <a href="">International</a>
+            <a href="">Contact</a>
+        </div>
+    </header>
+    <div class="bv">
+
+    </div>
+    <div class="a">
+        <div class="b">
+            <h1>Find the right programme</h1>
+        </div>
+        <div class="c">
+            <a href="">UNDERGRADUATE PROGRAMME</a>
+            <a href="">POSTGRADUATE PROGRAMME</a>
+            <a href="">DIPOLMA COURSE</a>
+            <a href="">RESEARCH & INNOVACTION</a>
+            <a href="">ONLINE COURSE</a>
+        </div>
+        <div class="d">
+            <div class="e"></div>
+            <div class="f">
+                <div class="g">
+                    <div class="h" style="background-image:url(image/programicon1.svg); background-repeat: no-repeat;"><h2>Engineering & Technology</h2></div>
+                    <div class="h" style="background-image:url(image/programicon2.svg); background-repeat: no-repeat;"><h2>Pharmacy</h2></div>
+                    <div class="h" style="background-image:url(image/programicon3.svg); background-repeat: no-repeat;"><h2>Law</h2></div>
+                </div>
+                <div class="g">
+                    <div class="h" style="background-image:url(image/programicon5.svg); background-repeat: no-repeat;"><h2>Management</h2></div>
+                    <div class="h" style="background-image:url(image/programicon3\ \(1\).svg); background-repeat: no-repeat;"><h2>Arts</h2></div>
+                    <div class="h" style="background-image:url(image/programicon6.svg); background-repeat: no-repeat;"><h2>Science</h2></div>
+                </div>
+                <div class="g">
+                    <div class="h" style="background-image:url(image/computericon.svg); background-repeat: no-repeat;"><h2>Computer Application</h2></div>
+                    <div class="h" style="background-image:url(image/Physiotherapy\ \(1\).svg); background-repeat: no-repeat;"><h2>Physiotherapy</h2></div>
+                    <div class="h" style="background-image:url(image/Nursing.svg); background-repeat: no-repeat;"><h2>Nursing</h2></div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+
+    <div class="how">
+        <div class="how1"><h1>Why US</h1></div>
+        <div class="how2">
+            <div class="howin" >
+                <div class="div1" style="background-image: url(image/cardicon1.svg); background-repeat: no-repeat; background-size:calc(180px); "><h1>A+</h1></div>
+                <div class="div2">NAAC Accredited</div>
+            </div>
+            <div class="howin">
+                <div class="div1" style="background-image: url(image/cardicon2.svg); background-repeat: no-repeat; background-size:calc(180px); "><h1>Tier-1</h1></div>
+                <div class="div2">NBA Accreditation</div>
+            </div>
+            <div class="howin">
+                <div class="div1" style="background-image: url(image/cardicon3.svg); background-repeat: no-repeat; background-size:calc(180px); "><h1>770+</h1></div>
+                <div class="div2">Patents Filed</div>
+            </div>
+            <div class="howin">
+                <div class="div1" style="background-image: url(image/cardicon4.svg); background-repeat: no-repeat; background-size:calc(180px); "><h1>250</h1></div>
+                <div class="div2">Global Alliances</div>
+            </div>
+        </div>
+    </div>
+    <div class="snap">
+        <div class="snap1"><h1>Life on Campus</h1></div>
+        <div class="snap2">
+            <div class="snap21" style="background-image: url(image/festival.png); background-repeat: no-repeat; background-size:cover; "><h1>Festival</h1></div>
+            <div class="snap22">
+                <div class="met">
+                    <div class="kk" style="background-image: url(image/campus-beat.png); background-repeat: no-repeat; background-size:cover; "><h1>campus-beat</h1></div>
+                    <div class="kk" style="background-image: url(image/sports.png); background-repeat: no-repeat; background-size:cover; "><h1>sports</h1></div>
+                    <div class="kk" style="background-image: url(image/cultural-festival.jpg); background-repeat: no-repeat; background-size:cover; "><h1>cultural-festival</h1></div>
+                    <div class="kk" style="background-image: url(image/mu-fest.jpg); background-repeat: no-repeat; background-size:cover; "><h1>mu-fest</h1></div>
+                </div>
+                <div class="mete">
+                    <div class="ww" style="background-image: url(image/student-club.jpg); background-repeat: no-repeat; background-size:cover; "><h1>Student-club</h1></div>
+                    <div class="ww" style="background-image: url(image/cafeteria.png); background-repeat: no-repeat; background-size:cover; "><h1>Cafeteria</h1></div>
+                    <div class="ww" style="background-image: url(image/advance-lab.jpg); background-repeat: no-repeat; background-size:cover; "><h1>Advance-lab</h1></div>
+                </div>
+                
+            </div>
+        </div>
+    </div>
+    <div class="pho">
+        <div class="pho1"><h1>Stories of Excellence</h1></div>
+        <div class="pho2">
+            <a href="">STUDENTS</a>
+            <a href="">RECRUITERS</a>
+            <a href="">ALUMNI</a>
+            <a href="">PARENTS</a>
+        </div>
+        <div class="pho3">
+            <div class="pho33" style="background-image: url(image/Aditya-Narayan-Singh-scaled.jpg); background-repeat: no-repeat; background-size:cover; "></div>
+            <div class="pho33" style="background-image: url(image/Jay-Parmar-scaled.jpg); background-repeat: no-repeat; background-size: cover; "></div>
+            <div class="pho33" style="background-image: url(image/Priyanka-Shah-scaled.jpg); background-repeat: no-repeat; background-size:cover; "></div>
+        </div>
+        
+
+    </div>
+    <div class="call">
+        <div class="call1"><h1>Collaborations & Associations (MOU)</h1></div>
+        <div class="call2">
+            <div class="calim1" style="background-image: url(image/WEFAA-Robotics-Pte.-Ltd-scaled.jpg); background-repeat: no-repeat; background-size:cover; ">WEFAA Robotics Pte. Ltd. <br> <a href="">Read more</a> </div>
+            <div class="calim2">
+                <div class="calim21"  style="background-image: url(image/The-Institute-of-Chartered-Accountants-of-India-scaled.jpg); background-repeat: no-repeat; background-size:cover; ">The Institute of Chartered Accountants of India <br> <a href="">Read more</a></div>
+                <div class="calim21"  style="background-image: url(image/DSC_9057-1-scaled.jpg); background-repeat: no-repeat; background-size:cover; ">MoU – Inter American University of Puerto Rico (IAUPR), USA and MU<a href="">Read More</a></div>
+            </div>
+        </div>
+        <div class="call3">
+            <div class="c3" style="background-image: url(image/G2A1267-1.jpg); background-repeat: no-repeat; background-size:cover; ">MoU Edfibre – Australia, and Marwadi University – India <br><a href="">Read More</a></div>
+            <div class="c3" style="background-image: url(image/MoU-signing-ceremony-MU-India-and-APU-Malaysia-2-scaled.jpg); background-repeat: no-repeat; background-size:cover; ">MoU between Marwadi University, India and Asia Pacific University, Malaysia <br> <a href="">Read More</a></div>
+            <div class="c3" style="background-image: url(image/IBM-scaled.jpg); background-repeat: no-repeat; background-size:cover; ">IBM Innovation Center for Education Program <br> <a href="">Read more</a></div>
+        </div>
+        <div class="bot">
+             <button>View more</button>
+        </div>
+        
+    </div>
+    <footer>
+        © Copyright Marwadi University. All Rights Reserved, 2025
+    </footer>
+</body>
+</html>
